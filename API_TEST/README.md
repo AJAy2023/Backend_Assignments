@@ -2,7 +2,7 @@
 
 A beginner-friendly backend project built with **Node.js** and **Express.js** that demonstrates how real-world servers handle environment configuration, API health checks, and centralized error handling.
 
-This project is intentionally kept simple and implemented in a **single file (`node.js`)** to focus on core backend concepts.
+This project is intentionally kept simple and implemented in a **single file (`index.js`)** to focus on core backend concepts.
 
 ---
 
@@ -29,10 +29,10 @@ This project is intentionally kept simple and implemented in a **single file (`n
 ## 📁 Project Structure
 
 .
-├── index.js
-├── .env
-├── package.json
-└── README.md
+├── index.js|
+├── .env|
+├── package.json|
+└── README.md|
 
 
 
